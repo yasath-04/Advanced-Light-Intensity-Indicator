@@ -118,8 +118,8 @@ LDR Divider ─► Buffer ─► 2nd-Order Butterworth LPF (fc = 15 Hz) ─► B
 
 ## Acknowledgments
 
-* **Module Lecturer:** Dr. Logeeshan
+* **Module Lecturer:** Dr. Logeeshan Velmanickam
 
-* **Instructor:** Mr. Kaviru
+* **Instructor:** Mr. Kaviru Nimsith
 
 * **Team (Group 4):** Department of Electrical Engineering, University of Moratuwa (3rd Semester — Digital Signal Processing)
