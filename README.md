@@ -7,7 +7,7 @@ A purely hardware-based ambient light monitoring and processing system built usi
 
 Developed as the 3rd-semester project for the **Digital Signal Processing** module at the Department of Electrical Engineering, University of Moratuwa.
 
-![Physical Stripboard Prototype](media/prototype_board.jpg)
+![Physical Stripboard Prototype](media/prototype_board.jpeg)
 
 ---
 
