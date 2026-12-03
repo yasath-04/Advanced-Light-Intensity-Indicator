@@ -68,9 +68,9 @@ LDR Divider ─► Buffer ─► 2nd-Order Butterworth LPF (fc = 15 Hz) ─► B
 * **Arithmetic & Rounding:** On every sample clock edge ($T_{\text{sub}} = 75\text{–}225\text{ s}$ across 256 counts), three chained `74LS83` 4-bit adders compute:
   
 
-  $$
+  $
   \text{Total} \leftarrow \text{Total} + (2c + 1)
-  $$
+  $
 
   
   stored in two `74HC273` registers (maximum sum $256 \times 15 = 3840 < 4096$, fitting cleanly in 12 bits).
@@ -84,9 +84,9 @@ LDR Divider ─► Buffer ─► 2nd-Order Butterworth LPF (fc = 15 Hz) ─► B
 * **Summation, Rounding & Division by 4:** Four `74LS83` adders and a `74HC32` OR gate compute:
   
 
-  $$
+  $
   \text{Avg}(n) = \left\lfloor \frac{B(n) + B(n-1) + B(n-2) + B(n-3) + 2}{4} \right\rfloor
-  $$
+  $
 
   
   Adding $+2$ rounds the result to the nearest level, and leaving the two LSBs (`S1`, `S2`) unconnected divides by $4$ with zero extra hardware before driving the **Average** 7-segment display via a `74HC4511` (with a manual reset push-button on `MR`).
