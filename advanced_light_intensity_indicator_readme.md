@@ -68,9 +68,7 @@ LDR Divider ─► Buffer ─► 2nd-Order Butterworth LPF (fc = 15 Hz) ─► B
 * **Arithmetic & Rounding:** On every sample clock edge ($T_{\text{sub}} = 75\text{–}225\text{ s}$ across 256 counts), three chained `74LS83` 4-bit adders compute:
   
 
-  $
-  \text{Total} \leftarrow \text{Total} + (2c + 1)
-  $
+  $\text{Total} \leftarrow \text{Total} + (2c + 1)$
 
   
   stored in two `74HC273` registers (maximum sum $256 \times 15 = 3840 < 4096$, fitting cleanly in 12 bits).
