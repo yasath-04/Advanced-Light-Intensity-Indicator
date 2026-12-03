@@ -82,9 +82,7 @@ LDR Divider ─► Buffer ─► 2nd-Order Butterworth LPF (fc = 15 Hz) ─► B
 * **Summation, Rounding & Division by 4:** Four `74LS83` adders and a `74HC32` OR gate compute:
   
 
-  $
-  \text{Avg}(n) = \left\lfloor \frac{B(n) + B(n-1) + B(n-2) + B(n-3) + 2}{4} \right\rfloor
-  $
+  $\text{Avg}(n) = \left\lfloor \frac{B(n) + B(n-1) + B(n-2) + B(n-3) + 2}{4} \right\rfloor$
 
   
   Adding $+2$ rounds the result to the nearest level, and leaving the two LSBs (`S1`, `S2`) unconnected divides by $4$ with zero extra hardware before driving the **Average** 7-segment display via a `74HC4511` (with a manual reset push-button on `MR`).
