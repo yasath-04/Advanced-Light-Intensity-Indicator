@@ -35,3 +35,5 @@ LDR Divider ─► Buffer ─► 2nd-Order Butterworth LPF (fc = 15 Hz) ─► B
                                                                                  │
                                                                                  ▼
                                                                       [Average Value Display]
+
+Stage-by-Stage Engineering Breakdown1. Analog Signal Conditioning (Sallen-Key Low-Pass Filter)Purpose: Eliminates $50\text{–}100\text{ Hz}$ artificial lighting flicker and power-line noise while passing genuine ambient light changes.Topology: 2nd-order unity-gain Sallen-Key Butterworth low-pass filter using LM324 op-amps, isolated by input and output unity-gain buffers to prevent LDR impedance loading and comparator loading.Design Parameters:Cutoff frequency: $f_c = 15\text{ Hz}$ ($R_1 = R_2 = 150\text{ k}\Omega$, $C_1 = 100\text{ nF}$, $C_2 = 50\text{ nF}$)Quality factor: $Q = \frac{1}{\sqrt{2}} \approx 0.707$Attenuation: $\ge 20\text{ dB}$ ($90\%$ voltage reduction) at $50\text{ Hz}$
