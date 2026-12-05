@@ -110,7 +110,7 @@ LDR Divider ─► Buffer ─► 2nd-Order Butterworth LPF (fc = 15 Hz) ─► B
 
 * [`/simulations`](simulations/) — Complete simulation project files.
 
-* [`/media`](media/) — Prototype photos, oscilloscope FFT captures, schematics, and [`explanation.mp4`](media/explanation.mp4).
+* [`/media`](media/) — Prototype photos, oscilloscope FFT captures, schematics, and [`explanation.mp4`](media/explanation.mp4)(https://youtu.be/ZXimdenrFOY).
 
 ## Acknowledgments
 
